@@ -1,0 +1,145 @@
+.headerr {
+    width: 100%;
+    height: 85px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+}
+
+.navbar {
+    width: 1440px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 152px;
+    height: 152px;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+}
+
+.links {
+    width: 50%;
+    padding-top: 20px;
+}
+
+.links ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.links ul li {
+    list-style: none;
+}
+
+/* 🔵 Link stili və hover/active effekti */
+.links ul li a {
+    color: #000000;
+    font-size: var(--primary-size-16);
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.links ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: rgba(39, 142, 242, 1);
+    left: 0;
+    bottom: -2px;
+    transition: width 0.3s ease;
+}
+
+.links ul li a:hover,
+.links ul li a:focus,
+.links ul li a:active {
+    color: rgba(39, 142, 242, 1);
+}
+
+.links ul li a:hover::after,
+.links ul li a:focus::after,
+.links ul li a:active::after {
+    width: 100%;
+}
+
+/* 🔹 Aktiv səhifə üçün class (əgər istəsən) */
+.links ul li a.active {
+    color: rgba(39, 142, 242, 1);
+}
+
+.links ul li a.active::after {
+    width: 100%;
+}
+
+.others {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.search img {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    right: 10px;
+}
+
+.search {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.search input {
+    width: 189px;
+    height: 39px;
+    padding: 10px;
+    border-radius: 16px;
+    border: 1px solid #000;
+}
+
+.tools {
+    display: flex;
+    align-items: center;
+}
+
+.icons img {
+    width: 25px;
+    height: 25px;
+}
+
+.icons {
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.lang_icon {
+    font-size: 20px;
+}
+
+.lang {
+    width: 83px;
+    height: 41px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}

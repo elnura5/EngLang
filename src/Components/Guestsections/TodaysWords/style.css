@@ -1,0 +1,122 @@
+.words_boxes {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.word_box {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 16px 20px;
+  min-width: 411px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  background-color: white;
+  flex-direction: row;
+  box-shadow: 0px 2px 9px 0px rgba(0, 0, 0, 0.25);
+}
+
+
+
+/* Açılıb bağlanan hissənin animasiyası üçün container */
+.description-wrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+/* Açıq vəziyyətdə max-height artırılır */
+.description-wrapper.open {
+  max-height: 200px;
+  /* kifayət qədər böyük dəyər */
+}
+
+.word-title {
+  width: 84px;
+  height: 23px;
+  opacity: 1;
+  font-family: Arial;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(19, 19, 19, 1);
+
+
+}
+
+.word-title.blue-text {
+  color: rgba(77, 72, 250, 1);
+
+}
+
+.word-title:hover {
+  color: rgba(77, 72, 250, 1);
+
+}
+
+.go_photo img {
+  width: 24px;
+  height: 24px;
+  margin-left: 20px;
+  transition: filter 0.3s;
+}
+
+.go_photo img.blue-icon {
+  filter: brightness(0) saturate(100%) invert(32%) sepia(82%) saturate(682%) hue-rotate(185deg) brightness(97%) contrast(92%);
+}
+
+
+.name p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+
+.description {
+ width: 323px;
+height: 74px;
+opacity: 1;
+font-family: Arial;
+font-weight: 400;
+font-style: normal;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(0, 0, 0, 1);
+  margin-top: 12px;
+}
+
+.meaning {
+  font-size: 14px;
+  color: #333;
+}
+
+.example {
+  font-size: 13px;
+  font-style: italic;
+  color: #666;
+  margin-top: 4px;
+}
+
+.view_all {
+  text-align: right;
+  margin-top: 10px;
+  padding-bottom: 10px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  padding-right: 50px;
+}
+
+.section_three {
+  padding: 40px 20px;
+  height: 250px;
+}

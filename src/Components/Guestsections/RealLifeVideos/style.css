@@ -1,0 +1,114 @@
+.real-life-videos {
+    height: 463px;
+    opacity: 1;
+    top: 85px;
+    background: linear-gradient(270deg, #4EA8DE 0%, #BDE0FE 58.17%, #5390D9 99.7%);
+    padding-left: 120px;
+    padding-top: 80px;
+
+}
+
+.real-text h1 {
+    width: 692px;
+    height: 110px;
+    opacity: 1;
+    top: 73px;
+    left: 72px;
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 45px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(13, 13, 13, 1);
+}
+.real-btn{
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+.real-text{
+    display: grid;
+    gap: 20px;
+}
+
+.real-text p {
+    width: 664px;
+    height: 76px;
+    opacity: 1;
+    top: 216px;
+    left: 72px;
+    font-family: Arial;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(22, 21, 21, 1);
+
+
+}
+
+.btn-1 {
+    width: 141px;
+    height: 42px;
+    top: 355px;
+    left: 72px;
+    opacity: 1;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    gap: 10px;
+    background: rgba(39, 142, 242, 1);
+    border: 0px;
+
+}
+
+.btn-1 p {
+    width: 78px;
+    height: 18px;
+    opacity: 1;
+    font-family: Arial;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(21, 21, 21, 1);
+
+
+}
+
+.btn-2 {
+    width: 141px;
+    height: 42px;
+    top: 355px;
+    left: 251px;
+    opacity: 1;
+    border-radius: 5px;
+    border-width: 1px;
+    padding: 10px;
+    gap: 10px;
+    border: 1px solid rgba(18, 17, 17, 1);
+    background: none;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+
+}
+
+.btn-2 p {
+    width: 96px;
+    height: 18px;
+    opacity: 1;
+    font-family: Arial;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color-scheme: rgba(15, 14, 14, 1);
+}
